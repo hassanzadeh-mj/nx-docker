@@ -1,0 +1,43 @@
+# Dependencies and caches
+node_modules
+.nx/cache
+.pnpm-store
+**/node_modules
+**/.vite
+**/dist
+**/out-tsc
+**/test-output
+**/.turbo
+
+# Git and IDE
+.git
+.gitignore
+.cursor
+.vscode
+.idea
+*.log
+error.log
+
+# Local env and secrets
+.env
+.env.local
+.env.*.local
+*.local
+
+# Test and coverage
+**/coverage
+**/*.spec.ts
+**/*.spec.tsx
+**/*.test.ts
+**/*.test.tsx
+**/e2e
+**/playwright-report
+**/test-results
+
+# Docs and misc
+*.md
+!apps/**/README.md
+.DS_Store
+
+# Omit lockfile so pnpm resolves @org/* from workspace (avoids 404 for workspace packages)
+pnpm-lock.yaml

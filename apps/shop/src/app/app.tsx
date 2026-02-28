@@ -1,6 +1,6 @@
 import { lazy, Suspense } from 'react';
 import { Route, Routes, Navigate } from 'react-router-dom';
-import { LoadingSpinner } from '@org/shop-shared-ui';
+import { LoadingSpinner, PageHeader } from '@org/shop-shared-ui';
 import './app.css';
 
 // Lazy load feature components
@@ -10,11 +10,7 @@ const ProductDetail = lazy(() => import('@org/shop-feature-product-detail').then
 export function App() {
   return (
     <div className="app">
-      <header className="app-header">
-        <div className="header-content">
-          <h1 className="app-title">Nx Shop Demo</h1>
-        </div>
-      </header>
+      <PageHeader title="Nx Shop Demo" href='http://localhost:4201/products' />
 
       <main className="app-main">
         <Suspense fallback={<LoadingSpinner />}>

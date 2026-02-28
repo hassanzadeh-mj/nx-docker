@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Product, ApiResponse, PaginatedResponse, ProductFilter } from '@org/models';
-
-const API_URL = 'http://localhost:3333/api';
+import { API_URL } from '../api-url';
 
 export function useProducts(
   filter?: ProductFilter,
